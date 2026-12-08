@@ -1,4 +1,12 @@
-# smart-food-waste-agent
+if expiry_time.date() <= date.today():
+    if expiry_time.date() <= date.today():
+    st.warning("Attention: Check this food immediately.")
+else:
+    st.success("Food has time remaining according to your estimate.")
+    if expiry_time <= date.today():
+    st.warning("Attention: Check this food immediately.")
+else:
+    st.success("Food has time remaining according to your estimate.")# smart-food-waste-agent
 import streamlit as st
 from datetime import date, timedelta
 
